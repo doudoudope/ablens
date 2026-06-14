@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ablens": {
+      "command": "python",
+      "args": ["/Users/sarahzhang/Documents/playground/ablens/mcp_server.py"]
+    }
+  }
+}

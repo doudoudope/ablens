@@ -1,0 +1,12 @@
+{
+  "experiment_name": "aspect-ratio-redesign",
+  "analyzed_at": "2026-05-29T16:21:48.486463",
+  "lift": 7.89,
+  "confidence": "MEDIUM",
+  "recommendation": "ROLLBACK \ud83d\udd34",
+  "days_running": 10,
+  "anomalies": [
+    "Metric conflict: engagement up but crash rate also up",
+    "Crash rate increased by 1.60% in treatment"
+  ]
+}
